@@ -12,4 +12,6 @@ Design & Testbench/
 
 BQS Requirments.pdf  
 
+BQS Block Diagram
+
 WaveFrom Results
