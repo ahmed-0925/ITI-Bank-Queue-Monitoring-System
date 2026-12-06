@@ -1,11 +1,11 @@
 # ITI-Bank-Queue-Monitoring-System
 Modular Verilog HDL design and testbench for the ITI Bank Queue Monitoring System, tracking queue count, wait time , status flags, and boundary alarms via photocell edge detection and ROM lookup.
- ## Used Tools
--ModelSim
+## Used Tools
+ModelSim
 ## Design Methodology:
--Block Diagrams Structure 
--FSM Diagrams
+Block Diagrams Structure 
+FSM Diagrams
 ## Repository Structure:
--Design & Testbench/
--BQS Requirments.pdf  
--WaveFrom Results
+Design & Testbench/
+BQS Requirments.pdf  
+WaveFrom Results
