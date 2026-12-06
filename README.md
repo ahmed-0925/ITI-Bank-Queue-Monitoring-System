@@ -3,9 +3,12 @@ Modular Verilog HDL design and testbench for the ITI Bank Queue Monitoring Syste
 ## Used Tools
 ModelSim
 ## Design Methodology:
-Block Diagrams Structure 
+Block Diagrams Structure
+
 FSM Diagrams
 ## Repository Structure:
 Design & Testbench/
+
 BQS Requirments.pdf  
+
 WaveFrom Results
