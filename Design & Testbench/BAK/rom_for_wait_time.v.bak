@@ -1,0 +1,31 @@
+module rom_for_wait_time(
+
+	input [2:0]Pc,
+	input reset,
+	input [1:0]Tc,
+	output reg[3:0]data0,data1
+		
+			);
+
+	wire [4:0]Address; 
+	reg [7:0] rom [0: 31];
+	initial $readmemb("wait_time_table.txt", rom);
+
+
+assign Address={Pc,Tc};
+
+always@(*)
+if (reset)
+
+	 {data0,data1}=8'b0;
+
+	 //---a reset for the data if necssery. 
+else
+begin
+	   {data0,data1}=rom[Address]; 
+
+	//---dats is displayed depending on the counter state & tellers.
+end
+
+endmodule
+

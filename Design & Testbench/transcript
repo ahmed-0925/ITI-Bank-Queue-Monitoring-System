@@ -1,0 +1,193 @@
+# Compile of BCD_Decoder.v was successful.
+# Compile of bqs_system_integ.v was successful.
+# Compile of bqs_system_tb.v was successful.
+# Compile of Control_Counter.v was successful.
+# Compile of D_filp_flop.v was successful.
+# Compile of ed_to_count.v was successful.
+# Compile of Edge_Decetor.v was successful.
+# Compile of empty_&_full_alarm.v was successful.
+# Compile of empty_&_full_flags.v was successful.
+# Compile of rom_for_wait_time.v was successful.
+# 10 compiles, 0 failed with no errors.
+qiut
+# invalid command name "qiut"
+quit
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+Quit
+# ambiguous command name "Quit": QuitAndRemove QuitInit
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+leave
+# invalid command name "leave"
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+quit
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+version 
+# wrong # args: should be "versionNotGt a b"
+v
+# ambiguous command name "v": validTime validTimeUnit valueWidget variable vcd vcd2wlf vcddu_image vcom vcom_capture vcover vdel vdir vencrypt verifyOpenCompare verilog_image verilog_options_changed verror versionNotGt vgencomp vgroup_image vhdl_ams_arch_image vhdl_ams_body_image vhdl_ams_config_image vhdl_ams_entity_image vhdl_ams_pkg_image vhdl_context_decl_image vhdl_image vhdlams_image vhdldu_image vhencrypt view virt_bin_image virtual virtualif_image vish_vwait vlib vlist vlmExit vlog vlog_ams_cmodule_image vlog_ams_config_image vlog_ams_cspec_image vlog_ams_module_image vlog_capture vlogdu_image vmake vmap vmap_kernel vrm_image vrmconfig_image vrmlog_image vrun vsim vsimAuth vsimDate vsimId vsimPlatform vsimPrintUsage vsimVersion vsimVersionString vsim_break vsim_kernel vsim_kernel_async vsim_kernel_push vsim_kernel_quit vsim_kernel_waitpid vsim_switch_enable vsim_tcl_version vsource vsystem_load_pref vwait
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+quit
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+quit
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+# Break key hit
+quit
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)
+# couldn't read file "C:/mtitcl/vsim/pendingexclusions.tc_": Unknown error
+#     while executing
+# "PendingExclusion::CheckPendingExclusions"
+#     (procedure "quit" line 62)
+#     invoked from within
+# "quit"
+#     (command for "WM_DELETE_WINDOW" window manager protocol)

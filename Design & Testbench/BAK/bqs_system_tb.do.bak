@@ -1,0 +1,4 @@
+vlog *.v
+vsim bqs_system_tb
+add wave sim:/bqs_system_tb/*
+run all 

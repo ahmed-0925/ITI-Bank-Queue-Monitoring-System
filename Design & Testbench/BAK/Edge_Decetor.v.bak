@@ -1,0 +1,12 @@
+module Edge_Detector(ph,out,clk,rset);
+input ph,clk,rset;
+wire Q;
+output reg out;
+
+D_ff ff0(ph,clk,Q,rset);
+
+assign out=Q & ~(ph);
+
+endmodule
+
+

@@ -1,0 +1,24 @@
+module E_F_flags(reset,Pc,ff,ef);
+input reset;
+input [2:0]Pc;
+output reg ff,ef;
+parameter Full=3'b111;
+
+always@(*)
+if (reset)
+
+	{ff,ef}=2'b0; 
+	//---reset for the flags in nesscary cases. 
+else 
+
+	begin 
+	assign ff=(Pc!=Full)?0:1; 
+	//---full flag indcates that the queue is full and won't accpect any costumer for the time being.
+	
+	assign ef=!ff; 
+	//---empty flag indcates that the queue still accpect costumers for the time being.
+	end
+
+endmodule
+
+        

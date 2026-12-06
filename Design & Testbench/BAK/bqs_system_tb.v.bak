@@ -1,0 +1,53 @@
+`timescale 1ns/1ps
+module bqs_system_tb();
+    reg  clk, reset;
+    reg  frontphotocell, backphotocell;
+    reg [2:0]tellers;
+
+    wire  fullalarm, emptyalarm;
+    wire  fullflag, emptyflag;
+    wire [6:0]Sevensegmentout_count, Sevensegmentout_time0, Sevensegmentout_time1;
+
+    bqs_system uut(.clk(clk), .reset(reset), .frontphotocell(frontphotocell), .backphotocell(backphotocell), .tellers(tellers), .fullflag(fullflag), .emptyflag(emptyflag), .fullalarm(fullalarm), .emptyalarm(emptyalarm), .Sevensegmentout_count(Sevensegmentout_count), .Sevensegmentout_time0(Sevensegmentout_time0), .Sevensegmentout_time1(Sevensegmentout_time1));
+ 
+
+    always #1 clk=!clk; 
+        //---clk generatation
+
+    integer i;
+    initial 
+     begin
+     $monitor ("%b %b %b %b %d %b %b %b %b %b %b %b",clk , reset, frontphotocell, backphotocell, tellers, fullalarm, emptyalarm, fullflag, emptyflag, Sevensegmentout_count, Sevenegmentout_time0, Sevensegmentout_time1);
+    
+        clk=0; #0;
+	       	
+	tellers=3'b0; #0;
+
+	frontphotocell=0; #0;
+	
+	backphotocell=0; #0;	
+	//---initializing	
+
+        reset=1; #0;
+        //---reseting the system before testing 
+
+        reset=0; #1;
+        
+        for(i=0;i<9;i=i+1)
+        begin
+            tellers=tellers+3'b001;
+            backphotocell=!backphotocell; #1;
+        end
+        //---testing full alarm,flag  with the waiting time 
+
+         for(i=7;i>0;i=i-1)
+        begin
+            tellers=tellers+3'b001;
+            frontphotocell=!frontphotocell; #1;
+        end
+        //---testing empty alarm,flag  with the waiting time 
+
+     end
+endmodule
+
+

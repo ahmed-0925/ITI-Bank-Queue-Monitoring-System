@@ -1,0 +1,35 @@
+module ControlCounter(clk,rset,fpc,bpc,pc);
+input clk,rset,fpc,bpc;
+output reg [2:0] pc;
+parameter Back= 2'b10,
+	  Front=2'b01;
+        
+always@(posedge clk or posedge rset )
+if (rset) 
+    pc <=3'b0;
+    else
+    begin 
+        case({bpc,fpc})
+            Front:
+            if (pc!=3'b0)
+            pc<=pc-3'b001;
+            else 
+            begin
+                pc <= pc;
+            end
+
+
+            Back:
+            if (pc!=3'b111)
+            pc<=pc+3'b001;
+            else
+            begin
+                pc <= pc;
+            end
+
+            default:
+            pc <= pc;
+        endcase
+    end
+endmodule
+
